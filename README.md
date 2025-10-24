@@ -122,7 +122,11 @@ MySQL Connector/J JDBC Driver (mysql-connector-j-8.0.33.jar)
 
 Command Prompt / Terminal
 ```
-
+### Note:
+```bash
+add your actual local mysql password in- database.properties file - "db.password=  //your device mysql password
+" in this line
+```
 ### Installation
 ```bash
 1. Clone repository
@@ -141,10 +145,13 @@ db.password=your_password
 4. Download MySQL JDBC Driver
 Place mysql-connector-j-8.0.33.jar in project root
 Download: https://dev.mysql.com/downloads/connector/j/
+
 5. Compile Java files
+
 javac -cp ".;mysql-connector-j-8.0.33.jar" backend/.java frontend/.java
 
 6. Run Application
+
 java -cp ".;mysql-connector-j-8.0.33.jar" frontend.Main
 ```
 
