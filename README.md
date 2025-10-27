@@ -1,4 +1,4 @@
-# Lost & Found Item Tracker - College Management System
+# FindStuff - Lost & Found Item Tracker - College Management System
 
 <div align="center">
     
